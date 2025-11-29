@@ -4,7 +4,7 @@ import Counter from "./features/counter/Counter.jsx";
 export default function App() {
   return (
     <div>
-      <h1>redux-counter</h1>
+      <h1>Counter Application using Redux</h1>
       <Counter />
     </div>
   );
