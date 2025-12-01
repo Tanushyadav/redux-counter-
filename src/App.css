@@ -1,42 +1,104 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-wrap {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #97b7ee, #0e2236);
+}
+
+.counter-card {
+  background: rgb(194, 218, 235);
+  padding: 28px;
+  border-radius: 16px;
+  width: 380px;
   text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 6px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.subtitle {
+  color: #64748b;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.card-footer {
+  margin-top: 20px;
+  color: #94a3b8;
+  font-size: 0.9rem;
 }
 
-.card {
-  padding: 2em;
+.counter-inner > div {
+  padding: 0 !important;
 }
 
-.read-the-docs {
-  color: #888;
+.counter-inner h2 {
+  margin-bottom: 8px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.counter-inner h3 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.counter-inner button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  transition: 0.15s;
+}
+
+.counter-inner button:hover {
+  transform: translateY(-2px);
+  background: #4338ca;
+}
+
+.counter-inner button:nth-child(3) {
+  background: #ef4444;
+}
+.counter-inner button:nth-child(3):hover {
+  background: #dc2626;
+}
+
+.counter-inner input {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #416897;
+  margin-right: 8px;
+}
+
+.counter-inner input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.25);
+}
+
+/* Add button */
+.counter-inner div button:last-child {
+  background: #10b981;
+}
+
+.counter-inner div button:last-child:hover {
+  background: #059669;
 }
